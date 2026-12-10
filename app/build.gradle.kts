@@ -22,6 +22,9 @@ android {
         targetSdk = 35
         versionCode = 1
         versionName = "1.0.0"
+        // Phones only (the Galaxy S24 FE and virtually every current phone are arm64). Keeps the
+        // universal APK small; the Play Store AAB splits per ABI automatically.
+        ndk { abiFilters += listOf("arm64-v8a", "armeabi-v7a") }
     }
 
     signingConfigs {

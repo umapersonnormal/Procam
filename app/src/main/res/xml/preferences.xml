@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <PreferenceCategory app:title="@string/pref_cat_capture" app:iconSpaceReserved="false">
+        <ListPreference app:key="resolution" app:title="Resolução" app:entries="@array/resolution_labels"
+            app:entryValues="@array/resolution_values" app:defaultValue="8k" app:useSimpleSummaryProvider="true" app:iconSpaceReserved="false" />
+        <ListPreference app:key="format" app:title="Formato" app:entries="@array/format_labels"
+            app:entryValues="@array/format_values" app:defaultValue="jpeg" app:useSimpleSummaryProvider="true" app:iconSpaceReserved="false" />
+        <ListPreference app:key="jpeg_quality" app:title="Qualidade JPEG" app:entries="@array/jpeg_quality_values"
+            app:entryValues="@array/jpeg_quality_values" app:defaultValue="97" app:useSimpleSummaryProvider="true" app:iconSpaceReserved="false" />
+        <ListPreference app:key="burst_max" app:title="Máximo de fotos na rajada" app:entries="@array/burst_values"
+            app:entryValues="@array/burst_values" app:defaultValue="30" app:useSimpleSummaryProvider="true" app:iconSpaceReserved="false" />
+        <ListPreference app:key="sequence_count" app:title="Fotos no modo Sequência" app:entries="@array/sequence_count_values"
+            app:entryValues="@array/sequence_count_values" app:defaultValue="10" app:useSimpleSummaryProvider="true" app:iconSpaceReserved="false" />
+        <ListPreference app:key="sequence_interval" app:title="Intervalo da Sequência" app:entries="@array/sequence_interval_labels"
+            app:entryValues="@array/sequence_interval_values" app:defaultValue="0" app:useSimpleSummaryProvider="true" app:iconSpaceReserved="false" />
+        <ListPreference app:key="sports_shutter" app:title="Obturador do modo Movimento" app:entries="@array/sports_shutter_labels"
+            app:entryValues="@array/sports_shutter_values" app:defaultValue="1000" app:useSimpleSummaryProvider="true" app:iconSpaceReserved="false" />
+        <ListPreference app:key="long_exposure_seconds" app:title="Duração da longa exposição" app:entries="@array/long_exposure_labels"
+            app:entryValues="@array/long_exposure_values" app:defaultValue="4" app:useSimpleSummaryProvider="true" app:iconSpaceReserved="false" />
+        <SwitchPreferenceCompat app:key="long_exposure_trails" app:title="Longa exposição: rastros de luz"
+            app:summary="Ligado: mantém as luzes mais fortes (rastros). Desligado: média (água/nuvens sedosas)." app:defaultValue="false" app:iconSpaceReserved="false" />
+        <SwitchPreferenceCompat app:key="mirror_front" app:title="Espelhar câmera frontal" app:defaultValue="false" app:iconSpaceReserved="false" />
+    </PreferenceCategory>
+
+    <PreferenceCategory app:title="@string/pref_cat_quality" app:iconSpaceReserved="false">
+        <ListPreference app:key="profile" app:title="Perfil de imagem" app:entries="@array/profile_labels"
+            app:entryValues="@array/profile_values" app:defaultValue="natural" app:useSimpleSummaryProvider="true" app:iconSpaceReserved="false" />
+        <SeekBarPreference app:key="sharpness" app:title="Nitidez (%)" android:max="200" app:min="0" app:defaultValue="100"
+            app:showSeekBarValue="true" app:iconSpaceReserved="false" xmlns:android="http://schemas.android.com/apk/res/android" />
+        <SeekBarPreference app:key="noise_reduction" app:title="Redução de ruído (%)" android:max="200" app:min="0" app:defaultValue="100"
+            app:showSeekBarValue="true" app:iconSpaceReserved="false" xmlns:android="http://schemas.android.com/apk/res/android" />
+        <SeekBarPreference app:key="portrait_blur" app:title="Desfoque do Retrato (%)" android:max="100" app:min="0" app:defaultValue="55"
+            app:showSeekBarValue="true" app:iconSpaceReserved="false" xmlns:android="http://schemas.android.com/apk/res/android" />
+    </PreferenceCategory>
+
+    <PreferenceCategory app:title="@string/pref_cat_processing" app:iconSpaceReserved="false">
+        <SwitchPreferenceCompat app:key="mfnr_auto" app:title="Multiquadro automático (modo Auto)"
+            app:summary="Funde vários quadros para reduzir ruído quando a luz é limitada" app:defaultValue="true" app:iconSpaceReserved="false" />
+        <ListPreference app:key="mfnr_frames" app:title="Quadros da redução de ruído" app:entries="@array/frames_3_12"
+            app:entryValues="@array/frames_3_12" app:defaultValue="6" app:useSimpleSummaryProvider="true" app:iconSpaceReserved="false" />
+        <ListPreference app:key="night_frames" app:title="Quadros do modo Noite" app:entries="@array/frames_night"
+            app:entryValues="@array/frames_night" app:defaultValue="10" app:useSimpleSummaryProvider="true" app:iconSpaceReserved="false" />
+        <ListPreference app:key="sr_frames" app:title="Quadros da super-resolução" app:entries="@array/frames_sr"
+            app:entryValues="@array/frames_sr" app:defaultValue="8" app:useSimpleSummaryProvider="true" app:iconSpaceReserved="false" />
+        <ListPreference app:key="hdr_brackets" app:title="Exposições do HDR" app:entries="@array/hdr_labels"
+            app:entryValues="@array/hdr_values" app:defaultValue="3" app:useSimpleSummaryProvider="true" app:iconSpaceReserved="false" />
+        <ListPreference app:key="raw_stack" app:title="Empilhamento RAW (Pro RAW)" app:entries="@array/raw_stack_labels"
+            app:entryValues="@array/raw_stack_values" app:defaultValue="1" app:useSimpleSummaryProvider="true" app:iconSpaceReserved="false" />
+        <SwitchPreferenceCompat app:key="ai_enhance" app:title="Aprimoramento por cena (IA)"
+            app:summary="Classifica a cena no aparelho e ajusta ruído, nitidez e cor por região. Nunca adiciona ou remove conteúdo." app:defaultValue="false" app:iconSpaceReserved="false" />
+        <SeekBarPreference app:key="ai_strength" app:title="Intensidade do aprimoramento (%)" android:max="100" app:min="0" app:defaultValue="60"
+            app:dependency="ai_enhance" app:showSeekBarValue="true" app:iconSpaceReserved="false" xmlns:android="http://schemas.android.com/apk/res/android" />
+        <SwitchPreferenceCompat app:key="save_original" app:title="Guardar quadro original para Antes/Depois"
+            app:summary="Armazenado de forma privada no app (limite de 1,5 GB)" app:defaultValue="true" app:iconSpaceReserved="false" />
+        <SwitchPreferenceCompat app:key="thermal_protection" app:title="Proteção térmica"
+            app:summary="Reduz quadros e threads quando o aparelho esquenta" app:defaultValue="true" app:iconSpaceReserved="false" />
+    </PreferenceCategory>
+
+    <PreferenceCategory app:title="@string/pref_cat_interface" app:iconSpaceReserved="false">
+        <ListPreference app:key="grid" app:title="Grade" app:entries="@array/grid_labels"
+            app:entryValues="@array/grid_values" app:defaultValue="thirds" app:useSimpleSummaryProvider="true" app:iconSpaceReserved="false" />
+        <SwitchPreferenceCompat app:key="level" app:title="Nível eletrônico" app:defaultValue="true" app:iconSpaceReserved="false" />
+        <SwitchPreferenceCompat app:key="histogram" app:title="Histograma ao vivo" app:defaultValue="true" app:iconSpaceReserved="false" />
+        <SwitchPreferenceCompat app:key="zebra" app:title="Indicador de superexposição (zebra)" app:defaultValue="true" app:iconSpaceReserved="false" />
+        <SeekBarPreference app:key="zebra_threshold" app:title="Limiar da zebra (%)" android:max="100" app:min="80" app:defaultValue="98"
+            app:dependency="zebra" app:showSeekBarValue="true" app:iconSpaceReserved="false" xmlns:android="http://schemas.android.com/apk/res/android" />
+        <SwitchPreferenceCompat app:key="focus_peaking" app:title="Focus peaking (foco manual)" app:defaultValue="true" app:iconSpaceReserved="false" />
+        <SwitchPreferenceCompat app:key="shutter_sound" app:title="Som do obturador" app:defaultValue="true" app:iconSpaceReserved="false" />
+        <SwitchPreferenceCompat app:key="haptics" app:title="Vibração" app:defaultValue="true" app:iconSpaceReserved="false" />
+        <SwitchPreferenceCompat app:key="volume_keys" app:title="Botões de volume disparam" app:defaultValue="true" app:iconSpaceReserved="false" />
+    </PreferenceCategory>
+
+    <PreferenceCategory app:title="@string/pref_cat_storage" app:iconSpaceReserved="false">
+        <Preference app:key="storage_pick" app:title="Local de armazenamento" app:iconSpaceReserved="false" />
+        <ListPreference app:key="folder_organization" app:title="Organização em pastas" app:entries="@array/folder_labels"
+            app:entryValues="@array/folder_values" app:defaultValue="mode" app:useSimpleSummaryProvider="true" app:iconSpaceReserved="false" />
+    </PreferenceCategory>
+
+    <PreferenceCategory app:title="@string/pref_cat_about" app:iconSpaceReserved="false">
+        <Preference app:key="hardware_report" app:title="@string/hardware_report"
+            app:summary="Capacidades reais das câmeras deste aparelho (Camera2)" app:iconSpaceReserved="false" />
+        <Preference app:key="licenses" app:title="@string/licenses" app:iconSpaceReserved="false" />
+        <Preference app:key="version" app:title="Versão" app:iconSpaceReserved="false" app:selectable="false" />
+    </PreferenceCategory>
+</PreferenceScreen>

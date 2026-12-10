@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="surface">#FF0E0E10</color>
+    <color name="surface_2">#FF1A1A1E</color>
+    <color name="panel">#CC101014</color>
+    <color name="accent">#FFFFC107</color>
+    <color name="accent_dim">#80FFC107</color>
+    <color name="text_primary">#FFF2F2F2</color>
+    <color name="text_secondary">#FFA0A0A8</color>
+    <color name="warning">#FFFF5252</color>
+    <color name="ok">#FF4CAF50</color>
+    <color name="ic_launcher_background">#FF111114</color>
+</resources>

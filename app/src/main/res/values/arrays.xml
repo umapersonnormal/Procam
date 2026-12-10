@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="format_labels">
+        <item>JPEG</item><item>JPEG qualidade máxima</item><item>PNG (sem perdas)</item><item>HEIF</item><item>RAW DNG</item><item>RAW DNG + JPEG</item>
+    </string-array>
+    <string-array name="format_values">
+        <item>jpeg</item><item>jpeg_max</item><item>png</item><item>heif</item><item>dng</item><item>dng_jpeg</item>
+    </string-array>
+    <string-array name="resolution_labels">
+        <item>8K UHD (nativo se o sensor permitir)</item><item>Máxima nativa</item><item>4:3 padrão (binning)</item>
+        <item>16:9 nativo</item><item>1:1 nativo</item><item>8K por super-resolução (ampliado)</item>
+    </string-array>
+    <string-array name="resolution_values">
+        <item>8k</item><item>max</item><item>binned43</item><item>wide169</item><item>square</item><item>sr8k</item>
+    </string-array>
+    <string-array name="profile_labels">
+        <item>Natural</item><item>Vívido</item><item>Profissional</item><item>Cinematográfico</item><item>Neutro (para edição)</item>
+    </string-array>
+    <string-array name="profile_values">
+        <item>natural</item><item>vivid</item><item>professional</item><item>cinematic</item><item>neutral</item>
+    </string-array>
+    <string-array name="jpeg_quality_values">
+        <item>85</item><item>90</item><item>95</item><item>97</item><item>100</item>
+    </string-array>
+    <string-array name="frames_3_12">
+        <item>3</item><item>4</item><item>6</item><item>8</item><item>10</item><item>12</item>
+    </string-array>
+    <string-array name="frames_night">
+        <item>6</item><item>8</item><item>10</item><item>12</item><item>15</item><item>20</item>
+    </string-array>
+    <string-array name="frames_sr">
+        <item>4</item><item>6</item><item>8</item><item>10</item><item>12</item>
+    </string-array>
+    <string-array name="hdr_labels"><item>3 exposições</item><item>5 exposições</item></string-array>
+    <string-array name="hdr_values"><item>3</item><item>5</item></string-array>
+    <string-array name="raw_stack_labels"><item>Desligado (1 quadro)</item><item>4 quadros</item><item>8 quadros</item></string-array>
+    <string-array name="raw_stack_values"><item>1</item><item>4</item><item>8</item></string-array>
+    <string-array name="burst_values"><item>10</item><item>20</item><item>30</item><item>50</item></string-array>
+    <string-array name="sequence_count_values"><item>5</item><item>10</item><item>20</item><item>30</item><item>60</item></string-array>
+    <string-array name="sequence_interval_labels"><item>Rajada contínua</item><item>0,5 s</item><item>1 s</item><item>2 s</item><item>5 s</item><item>10 s</item></string-array>
+    <string-array name="sequence_interval_values"><item>0</item><item>0.5</item><item>1</item><item>2</item><item>5</item><item>10</item></string-array>
+    <string-array name="long_exposure_labels"><item>2 s</item><item>4 s</item><item>8 s</item><item>15 s</item><item>30 s</item></string-array>
+    <string-array name="long_exposure_values"><item>2</item><item>4</item><item>8</item><item>15</item><item>30</item></string-array>
+    <string-array name="sports_shutter_labels"><item>1/500 s</item><item>1/1000 s</item><item>1/2000 s</item><item>1/4000 s</item></string-array>
+    <string-array name="sports_shutter_values"><item>500</item><item>1000</item><item>2000</item><item>4000</item></string-array>
+    <string-array name="grid_labels"><item>Nenhuma</item><item>Regra dos terços</item><item>Proporção áurea</item><item>Quadrada</item><item>Diagonal</item></string-array>
+    <string-array name="grid_values"><item>none</item><item>thirds</item><item>phi</item><item>square</item><item>diagonal</item></string-array>
+    <string-array name="folder_labels"><item>Uma pasta única</item><item>Subpasta por modo</item><item>Subpasta por mês</item></string-array>
+    <string-array name="folder_values"><item>none</item><item>mode</item><item>date</item></string-array>
+</resources>

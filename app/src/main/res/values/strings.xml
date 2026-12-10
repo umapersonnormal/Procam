@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ultra Camera Pro 8K</string>
+    <string name="gallery">Galeria</string>
+    <string name="settings">Configurações</string>
+    <string name="hardware_report">Relatório de hardware</string>
+    <string name="licenses">Licenças e atribuições</string>
+
+    <!-- Modes -->
+    <string name="mode_auto">Auto</string>
+    <string name="mode_pro">Pro</string>
+    <string name="mode_raw">Pro RAW</string>
+    <string name="mode_hdr">HDR</string>
+    <string name="mode_night">Noite</string>
+    <string name="mode_portrait">Retrato</string>
+    <string name="mode_landscape">Paisagem</string>
+    <string name="mode_macro">Macro</string>
+    <string name="mode_panorama">Panorama</string>
+    <string name="mode_long_exposure">Longa exp.</string>
+    <string name="mode_astro">Astro</string>
+    <string name="mode_sports">Movimento</string>
+    <string name="mode_high_res">Alta res.</string>
+    <string name="mode_sr8k">SR 8K</string>
+    <string name="mode_sequence">Sequência</string>
+
+    <!-- Permissions / errors -->
+    <string name="permission_camera_title">Permissão de câmera necessária</string>
+    <string name="permission_camera_msg">O Ultra Camera Pro precisa acessar a câmera para fotografar. Nenhuma imagem sai do seu aparelho.</string>
+    <string name="grant">Permitir</string>
+    <string name="open_settings">Abrir configurações</string>
+    <string name="camera_error">Erro da câmera: %1$s</string>
+    <string name="camera_reconnecting">Reconectando à câmera…</string>
+    <string name="camera_in_use">A câmera está em uso por outro app.</string>
+    <string name="camera_disabled">A câmera foi desativada pela política do dispositivo.</string>
+
+    <!-- Capture feedback -->
+    <string name="saved">Salvo: %1$s</string>
+    <string name="processing">Processando %1$s… %2$d%%</string>
+    <string name="processing_queue_full">Aguarde: processando fotos anteriores</string>
+    <string name="hold_still">Mantenha o aparelho firme…</string>
+    <string name="tripod_detected">Tripé detectado</string>
+    <string name="capturing_frames">Capturando %1$d/%2$d</string>
+    <string name="thermal_warning">Aparelho aquecido: processamento reduzido</string>
+    <string name="thermal_critical">Temperatura crítica: modos multiquadro desativados</string>
+    <string name="not_supported">Não suportado por esta lente</string>
+    <string name="raw_not_supported">RAW não é exposto por esta lente/câmera</string>
+    <string name="manual_not_supported">Controle manual de sensor não disponível nesta lente</string>
+    <string name="panorama_hint">Gire o aparelho lentamente para a direita. Toque para finalizar.</string>
+    <string name="panorama_too_fast">Mais devagar</string>
+    <string name="recovered_photo">Foto recuperada após interrupção</string>
+    <string name="sr_label">Super-resolução (ampliada)</string>
+
+    <!-- Pro controls -->
+    <string name="iso">ISO</string>
+    <string name="shutter">VEL.</string>
+    <string name="ev">EV</string>
+    <string name="focus">FOCO</string>
+    <string name="wb">WB</string>
+    <string name="metering">MED.</string>
+    <string name="auto_short">A</string>
+    <string name="ae_af_locked">AE/AF bloqueado</string>
+
+    <!-- Gallery / viewer -->
+    <string name="no_photos">Nenhuma foto ainda</string>
+    <string name="all_folders">Todas</string>
+    <string name="delete_confirm">Excluir esta foto?</string>
+    <string name="delete">Excluir</string>
+    <string name="cancel">Cancelar</string>
+    <string name="share">Compartilhar</string>
+    <string name="info">Informações</string>
+    <string name="compare">Antes/Depois</string>
+    <string name="export">Exportar</string>
+    <string name="export_jpeg">Exportar como JPEG (100%)</string>
+    <string name="export_png">Exportar como PNG</string>
+    <string name="export_heif">Exportar como HEIF</string>
+    <string name="export_upscale">Ampliar para 8K (super-resolução de imagem única)</string>
+    <string name="export_copy">Salvar cópia em…</string>
+    <string name="exported">Exportado: %1$s</string>
+    <string name="before">ANTES</string>
+    <string name="after">DEPOIS</string>
+    <string name="no_original">Sem original salvo para comparação</string>
+
+    <!-- Settings -->
+    <string name="pref_cat_capture">Captura</string>
+    <string name="pref_cat_quality">Qualidade de imagem</string>
+    <string name="pref_cat_processing">Processamento computacional</string>
+    <string name="pref_cat_interface">Interface</string>
+    <string name="pref_cat_storage">Armazenamento</string>
+    <string name="pref_cat_about">Sobre</string>
+</resources>

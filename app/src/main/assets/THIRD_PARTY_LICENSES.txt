@@ -1,0 +1,127 @@
+ULTRA CAMERA PRO 8K - LICENÇAS E ATRIBUIÇÕES
+=============================================
+
+Este aplicativo foi escrito do zero. Ele não contém código copiado de aplicativos
+comerciais nem código proprietário. Os algoritmos de processamento de imagem
+(alinhamento, fusão multiquadro, super-resolução, HDR, modo noite, panorama,
+empilhamento RAW, mapeamento de tons e perfis de cor) estão no módulo "imaging",
+escrito em Kotlin puro para este projeto.
+
+Todo o processamento de imagem acontece no aparelho. Nenhuma foto é enviada para
+servidores (veja a observação sobre o ML Kit na seção 1).
+
+
+1. BIBLIOTECAS INCLUÍDAS NO APK
+-------------------------------
+
+AndroidX (Android Jetpack)
+  Componentes: core-ktx, appcompat, activity-ktx, lifecycle-runtime-ktx,
+               exifinterface, recyclerview, preference-ktx, documentfile, heifwriter
+  Autor: The Android Open Source Project / Google LLC
+  Licença: Apache License 2.0
+  Link: https://developer.android.com/jetpack/androidx
+        https://android.googlesource.com/platform/frameworks/support
+
+Material Components for Android
+  Autor: Google LLC
+  Licença: Apache License 2.0
+  Link: https://github.com/material-components/material-components-android
+
+Kotlin Standard Library
+  Autor: JetBrains s.r.o. e colaboradores do Kotlin
+  Licença: Apache License 2.0
+  Link: https://github.com/JetBrains/kotlin
+
+kotlinx.coroutines
+  Autor: JetBrains s.r.o. e colaboradores
+  Licença: Apache License 2.0
+  Link: https://github.com/Kotlin/kotlinx.coroutines
+
+Google ML Kit - Selfie Segmentation (com.google.mlkit:segmentation-selfie)
+Google ML Kit - Image Labeling (com.google.mlkit:image-labeling)
+  Autor: Google LLC
+  Licença: ML Kit Terms of Service (uso gratuito, inclusive em apps comerciais
+           distribuídos na Google Play) e Google APIs Terms of Service
+  Link: https://developers.google.com/ml-kit/terms
+        https://developers.google.com/terms
+  Uso no app: os modelos são empacotados no APK e executados apenas no aparelho.
+  A segmentação separa a pessoa do fundo no modo Retrato. A rotulagem de imagem
+  classifica o tipo de cena para o aprimoramento opcional. Nenhum dos dois gera
+  ou inventa conteúdo de imagem.
+  Observação de privacidade: as bibliotecas do ML Kit declaram as permissões
+  INTERNET e ACCESS_NETWORK_STATE e podem enviar à Google métricas anônimas de uso
+  e desempenho da própria biblioteca, conforme os termos acima. Fotos e quadros da
+  câmera nunca são enviados.
+
+Material Symbols / Material Icons (formas dos ícones vetoriais)
+  Autor: Google LLC
+  Licença: Apache License 2.0
+  Link: https://github.com/google/material-design-icons
+
+
+2. FERRAMENTAS DE BUILD (NÃO DISTRIBUÍDAS NO APK)
+-------------------------------------------------
+
+Android Gradle Plugin, Android SDK Build-Tools, Gradle, compilador Kotlin
+  Licenças: Apache License 2.0 / Android Software Development Kit License
+  Links: https://developer.android.com/studio/terms , https://gradle.org
+
+JUnit 4 (somente testes)
+  Licença: Eclipse Public License 1.0
+  Link: https://junit.org/junit4/
+
+
+3. ATRIBUIÇÕES CIENTÍFICAS (ALGORITMOS IMPLEMENTADOS A PARTIR DA LITERATURA)
+---------------------------------------------------------------------------
+
+As ideias abaixo foram implementadas de forma independente a partir das
+publicações. Nenhum código dos autores foi utilizado.
+
+- Fusão de exposições:
+  T. Mertens, J. Kautz, F. Van Reeth, "Exposure Fusion", Pacific Graphics 2007.
+- Pirâmides laplacianas:
+  P. Burt, E. Adelson, "The Laplacian Pyramid as a Compact Image Code",
+  IEEE Trans. Communications, 1983.
+- Alinhamento hierárquico por blocos e fusão robusta de rajadas:
+  S. W. Hasinoff et al., "Burst photography for high dynamic range and low-light
+  imaging on mobile cameras", ACM SIGGRAPH Asia 2016.
+- Super-resolução multiquadro com kernels de reconstrução (estilo drizzle):
+  B. Wronski et al., "Handheld Multi-Frame Super-Resolution", ACM SIGGRAPH 2019.
+  A. S. Fruchter, R. N. Hook, "Drizzle", PASP 2002.
+- Refinamento subpixel:
+  B. D. Lucas, T. Kanade, "An Iterative Image Registration Technique", IJCAI 1981.
+- Estimativa de ruído:
+  J. Immerkær, "Fast Noise Variance Estimation", CVIU 1996.
+- Filtro bilateral:
+  C. Tomasi, R. Manduchi, "Bilateral Filtering for Gray and Color Images", ICCV 1998.
+- Interpolação Lanczos:
+  C. E. Duchon, "Lanczos Filtering in One and Two Dimensions", J. Appl. Meteor. 1979.
+- Temperatura de cor e lugar geométrico da luz do dia:
+  CIE 15:2004 Colorimetry. Aproximação do lugar geométrico de Planck de
+  Kim et al., patente US7024034 (fórmula de domínio público usada como aproximação
+  numérica).
+- Projeção cilíndrica para panoramas:
+  R. Szeliski, "Image Alignment and Stitching: A Tutorial", 2006.
+
+
+4. TEXTO DA LICENÇA APACHE 2.0 (RESUMO E LINK)
+----------------------------------------------
+
+Licensed under the Apache License, Version 2.0 (the "License"); you may not use
+these files except in compliance with the License. You may obtain a copy of the
+License at
+
+    https://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software distributed
+under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR
+CONDITIONS OF ANY KIND, either express or implied. See the License for the
+specific language governing permissions and limitations under the License.
+
+
+5. MARCAS
+---------
+
+Samsung e Galaxy são marcas da Samsung Electronics Co., Ltd. Android, Google Play
+e ML Kit são marcas da Google LLC. Este aplicativo é independente e não é afiliado
+a nenhuma dessas empresas nem endossado por elas.
