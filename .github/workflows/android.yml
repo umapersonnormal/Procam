@@ -18,6 +18,8 @@ jobs:
       - uses: android-actions/setup-android@v3
       - name: Imaging engine tests
         run: ./gradlew :imaging:test
+      - name: UI tests (Robolectric)
+        run: ./gradlew :app:testDebugUnitTest
       - name: Lint
         run: ./gradlew :app:lintRelease
       - name: Build APK and AAB

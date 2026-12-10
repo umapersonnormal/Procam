@@ -39,7 +39,7 @@ class CameraCaps(val id: String, val chars: CameraCharacteristics) {
         get() = Build.VERSION.SDK_INT >= Build.VERSION_CODES.S &&
             hasCap(CameraMetadata.REQUEST_AVAILABLE_CAPABILITIES_ULTRA_HIGH_RESOLUTION_SENSOR)
 
-    val physicalIds: Set<String> = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.P) chars.physicalCameraIds else emptySet()
+    val physicalIds: Set<String> = try { chars.physicalCameraIds } catch (e: Exception) { emptySet() }
 
     val focalLengths: FloatArray = chars.get(CameraCharacteristics.LENS_INFO_AVAILABLE_FOCAL_LENGTHS) ?: FloatArray(0)
     val apertures: FloatArray = chars.get(CameraCharacteristics.LENS_INFO_AVAILABLE_APERTURES) ?: FloatArray(0)

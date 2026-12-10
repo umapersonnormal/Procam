@@ -3,7 +3,7 @@
 Aplicativo de câmera profissional para Android (Kotlin + Camera2). Foi otimizado para o
 Samsung Galaxy S24 FE e funciona em qualquer aparelho com Android 10 (API 29) ou superior.
 
-- **Pacote:** `com.ultracamera.pro`. Versão 1.0.0 (versionCode 1).
+- **Pacote:** `com.ultracamera.pro`. Versão 1.0.1 (versionCode 2).
 - **minSdk 29 / targetSdk 35.** Pronto para AAB (`./gradlew :app:bundleRelease`).
 - **Módulos:**
   - `app`: interface, Camera2, armazenamento.
@@ -201,6 +201,14 @@ Legenda de validação:
 **Validado neste ambiente:**
 - `./gradlew :imaging:test`: 10 testes de algoritmo, todos passam, com os números acima. As cenas
   são sintéticas, com ruído, deslocamentos subpixel, objetos em movimento e altas luzes.
+- Testes de interface em Android simulado (Robolectric, Android 14 e 15), em
+  `app/src/test`:
+  - todas as telas abrem e fecham sem erro: câmera (com e sem permissão), galeria,
+    configurações, licenças e relatório de hardware;
+  - com câmeras simuladas no formato do S24 FE (câmera lógica traseira com zoom, streams de
+    12 MP, frontal), o app abre a câmera, cria a sessão, percorre os 15 modos, alterna para a
+    frontal e volta, usa os botões da barra superior e pausa/retoma sem fechar.
+  - Para rodar: `./gradlew :app:testDebugUnitTest`.
 - Compilação completa do app (debug e release com R8).
 - Lint: **0 erros**.
 - AAB gerado.
@@ -208,7 +216,8 @@ Legenda de validação:
 
 **Não validado:**
 - O ambiente de desenvolvimento não tem um aparelho Android nem aceleração de hardware para
-  emulador. Por isso **nenhum fluxo de câmera foi executado em um aparelho real**: abertura da
+  emulador. A simulação não entrega imagens reais do sensor, então **a captura e o
+  processamento de fotos não foram executados num aparelho real**: abertura da
   câmera, captura, controles manuais, salvamento, galeria e desempenho no S24 FE.
 - Esses recursos estão marcados **[C]**: implementados e compilados, mas aguardando teste no
   aparelho.
@@ -226,3 +235,10 @@ A lista completa de bibliotecas, autores, licenças, links e atribuições cient
 `app/src/main/assets/THIRD_PARTY_LICENSES.txt`. No app, ela fica em **Configurações → Licenças e
 atribuições**. Todas as dependências são compatíveis com distribuição na Google Play: Apache 2.0
 e os Termos do ML Kit.
+
+## Histórico
+
+- **1.0.1:** corrige o fechamento imediato ao abrir o app (os botões da barra superior não
+  tinham largura/altura definidas, e o Android abortava ao montar a tela). Adiciona testes de
+  interface em Android simulado. Leitura das câmeras físicas tolerante a falhas.
+- **1.0.0:** versão inicial.

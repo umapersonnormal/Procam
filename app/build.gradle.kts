@@ -20,8 +20,8 @@ android {
         applicationId = "com.ultracamera.pro"
         minSdk = 29
         targetSdk = 35
-        versionCode = 1
-        versionName = "1.0.0"
+        versionCode = 2
+        versionName = "1.0.1"
         // Phones only (the Galaxy S24 FE and virtually every current phone are arm64). Keeps the
         // universal APK small; the Play Store AAB splits per ABI automatically.
         ndk { abiFilters += listOf("arm64-v8a", "armeabi-v7a") }
@@ -63,6 +63,17 @@ android {
     packaging {
         resources.excludes += setOf("META-INF/*.kotlin_module", "META-INF/AL2.0", "META-INF/LGPL2.1")
     }
+    testOptions {
+        unitTests.isIncludeAndroidResources = true
+        unitTests.all {
+            it.maxHeapSize = "2g"
+            // Optional: -ProbolectricDepsDir=/path to run Robolectric offline with pre-downloaded jars.
+            (project.findProperty("robolectricDepsDir") as String?)?.let { dir ->
+                it.systemProperty("robolectric.offline", "true")
+                it.systemProperty("robolectric.dependency.dir", dir)
+            }
+        }
+    }
     lint {
         abortOnError = false
         checkReleaseBuilds = true
@@ -89,4 +100,8 @@ dependencies {
     implementation(libs.coroutines.android)
     implementation(libs.mlkit.segmentation)
     implementation(libs.mlkit.labeling)
+
+    testImplementation(libs.junit)
+    testImplementation("org.robolectric:robolectric:4.14.1")
+    testImplementation("androidx.test:core:1.6.1")
 }
